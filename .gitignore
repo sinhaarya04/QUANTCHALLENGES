@@ -19,3 +19,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+
+# Virtual environments
+venv/
+.venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
